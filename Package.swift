@@ -18,7 +18,7 @@ let package = Package(
             url: "https://github.com/kishantuvoc/TapMindSDK.git",
             exact: "3.1.1"
         ),
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .upToNextMajor(from: "10.3.6"))
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", "13.1.0"..<"14.0.0")
     ],
     targets: [
         // 1. The actual binary framework
