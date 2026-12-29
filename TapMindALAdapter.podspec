@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'TapMindALAdapter'
-  s.version          = '3.0.3'
+  s.version          = '3.0.4'
   s.summary          = 'A high-performance iOS Adapter for delivering intelligent and optimized ads.'
 
   s.description      = <<-DESC
@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Kishan Italiya' => 'kishan.italiya@tovoc.com' }
 
-  s.platform         = :ios, '13.0'
+  s.platform         = :ios, '15.0'
   s.swift_version    = '5.0'
 
   s.source           = {
@@ -25,6 +25,6 @@ s.vendored_frameworks = 'TapMindALAdapter.xcframework'
 #s.static_framework = true
 s.requires_arc = true
 # 👉 Dependencies
-  s.dependency 'TapMindSDK','3.1.0'
+  s.dependency 'TapMindSDK','3.1.1'
     s.dependency 'AppLovinSDK'
 end

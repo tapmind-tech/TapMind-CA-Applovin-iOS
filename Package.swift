@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "TapMindALAdapter",
     platforms: [
-        .iOS(.v13) // The minimum iOS version your SDK supports
+        .iOS(.v15) // The minimum iOS version your SDK supports
     ],
     products: [
         // This is what users will see when they add the package
@@ -16,7 +16,7 @@ let package = Package(
         // Google Mobile Ads official Swift Package
         .package(
             url: "https://github.com/kishantuvoc/TapMindSDK.git",
-            exact: "3.1.0"
+            exact: "3.1.1"
         ),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .upToNextMajor(from: "10.3.6"))
     ],

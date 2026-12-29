@@ -32,8 +32,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kishantuvoc/TapMindSDK.git",
       "state" : {
-        "revision" : "720ce5d0198c029a67e3b8c093ca480797505af4",
-        "version" : "3.1.0"
+        "revision" : "2578637f7d9249ae86441c8a8b74cbcd0661c5bf",
+        "version" : "3.1.1"
       }
     }
   ],
